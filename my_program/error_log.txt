@@ -1,0 +1,14 @@
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "C:\Users\x42sl\AppData\Local\Programs\Python\Python314\Lib\tkinter\__init__.py", line 2093, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "c:\Users\x42sl\Documents\python\my_program\ClassArchitecture.py", line 317, in on_bonus_gacha_clicked
+    self._roll_bonus_once()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Users\x42sl\Documents\python\my_program\ClassArchitecture.py", line 330, in _roll_bonus_once
+    self.current_weapon.bonuses = GachaLogic.roll_gogmazios_full(wt)
+                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^
+  File "c:\Users\x42sl\Documents\python\my_program\ClassArchitecture.py", line 126, in roll_gogmazios_full
+    bonus = random.sample(data.gogmazios_weapons_bonus["normal_weapon"])
+TypeError: Random.sample() missing 1 required positional argument: 'k'
