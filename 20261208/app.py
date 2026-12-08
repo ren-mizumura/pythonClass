@@ -24,5 +24,5 @@ map_data = pd.DataFrame(data)
 # 地図に散布図を描く
 st.map(map_data)
 
-image = Image.open('./img/dog.png')
+image = Image.open('./img/dog.jpg')
 st.image(image,width=400)
