@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Pythonクラブ</title>
+  <!-- 追加：CSSを読み込む -->
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+  {% if name == "部長" %}
+  <h1>部長、お疲れさまです！</h1>
+  {% elif name %}
+  <h1>ようこそ、{{ name }}さん！</h1>
+  {% else %}
+  <h1>Pythonクラブへようこそ</h1>
+  {% endif %}
+
+  <!-- 追加：名前を送るフォーム -->
+  <form action="/index" method="POST">
+    <input type="text" name="name" placeholder="名前を入力">
+    <input type="submit" value="送信">
+  </form>
+
+  <h2>活動内容 ({{ activities | length }}件)</h2>
+  <ul>
+    {% for activity in activities %}
+    <li>{{ activity }}</li>
+    {% endfor %}
+  </ul>
+
+  <!-- 追加：画像を表示する -->
+  <img src="/static/images/club.jpg" alt="Pythonクラブの画像" width="300">
+</body>
+
+</html>
